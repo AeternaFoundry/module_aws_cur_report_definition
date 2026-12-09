@@ -47,7 +47,7 @@ EOT
         (length(v.s3_prefix) >= 0 && length(v.s3_prefix) <= 256) && (can(regex("[0-9A-Za-z!\\-_.*'()]*", v.s3_prefix)))
       )
     ])
-    error_message = "all of: must be between 0 and 256 characters"
+    error_message = "all of: must be between 0 and 256 characters; must match [0-9A-Za-z!\\-_.*'()]*"
   }
   # Note: 7 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
